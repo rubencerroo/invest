@@ -1,0 +1,14 @@
+build/
+data/
+*.db
+*.db-wal
+*.db-shm
+*.log
+*.exe
+*.o
+*.obj
+*.a
+config/secrets.ini
+build-debug/
+informes/
+config/

@@ -1,0 +1,103 @@
+# Fondos cotizados (ETF).
+#
+# Formato:  TICKER | coste anual en % | papel | descripcion | domicilio | que compra
+#
+# "Que compra" no es un adorno. Un S&P 500 al 0,03% y un fondo mundial al 0,17%
+# se llevan 14 EUR de diferencia al anio por cada 10.000; pero uno compra 500
+# empresas de UN pais y el otro 9.000 de todo el mundo. Elegir por coste sin
+# mirar esto es optimizar el decimal y equivocarse en lo gordo.
+# Valores: mundo, desarrollados, eeuu, exeeuu, emergentes.
+#
+# EL DOMICILIO NO ES BUROCRACIA. Desde 2018, un particular de la UE no puede
+# comprar un ETF domiciliado en EE.UU.: la normativa PRIIPs exige un documento
+# (KID) que los fondos estadounidenses no publican, y el broker rechaza la
+# orden. Los de domicilio US quedan aqui como REFERENCIA de precio y coste,
+# pero el sistema no los propone para comprar desde Espana.
+#
+# El COSTE es el dato central de un fondo y por eso va en la lista y no se
+# descarga: es lo unico que se conoce con certeza por adelantado. La
+# rentabilidad futura no la sabe nadie; que un fondo te cobra un 0,95% al anio
+# sí. A treinta anios, la diferencia entre un 0,03% y un 0,95% se lleva cerca de
+# un cuarto del capital final. Es la unica palanca del inversor que funciona
+# siempre.
+#
+# Estos fondos NO se puntuan con el modelo de factores: no existe el ROIC de un
+# ETF. Se comparan entre ellos por coste, amplitud y comportamiento.
+
+# --- Nucleo: todo el mercado ------------------------------------------------
+VTI  | 0.03 | nucleo | Todo el mercado de acciones de EE.UU., unas 3.600 empresas | US | eeuu
+ITOT | 0.03 | nucleo | Todo el mercado de EE.UU. (iShares) | US | eeuu
+VOO  | 0.03 | nucleo | Las 500 mayores empresas de EE.UU. (S&P 500) | US | eeuu
+IVV  | 0.03 | nucleo | S&P 500 (iShares) | US | eeuu
+SPY  | 0.09 | nucleo | S&P 500, el mas negociado del mundo y el mas caro de los tres | US | eeuu
+VT   | 0.06 | nucleo | Todas las bolsas del mundo en un solo fondo | US | mundo
+
+# --- Fuera de EE.UU. --------------------------------------------------------
+VXUS | 0.05 | global | Todo el mundo excepto EE.UU. | US | exeeuu
+VEA  | 0.03 | global | Paises desarrollados excepto EE.UU. | US | desarrollados
+IEFA | 0.07 | global | Desarrollados excepto Norteamerica | US | desarrollados
+VWO  | 0.07 | global | Paises emergentes | US | emergentes
+IEMG | 0.09 | global | Emergentes (iShares) | US | emergentes
+
+# --- Sesgos de factor -------------------------------------------------------
+VTV  | 0.04 | factor | Empresas baratas (value) | US
+VUG  | 0.04 | factor | Empresas en crecimiento (growth) | US
+VYM  | 0.06 | factor | Alta rentabilidad por dividendo | US
+SCHD | 0.06 | factor | Dividendo con filtro de calidad | US
+DGRO | 0.08 | factor | Empresas que suben el dividendo cada anio | US
+VIG  | 0.05 | factor | Dividendo creciente (Vanguard) | US
+NOBL | 0.35 | factor | Aristocratas del dividendo; caro para lo que hace | US
+MTUM | 0.15 | factor | Momentum | US
+QUAL | 0.15 | factor | Calidad | US
+USMV | 0.15 | factor | Minima volatilidad | US
+
+# --- Tamano -----------------------------------------------------------------
+VO   | 0.04 | tamano | Empresas medianas | US
+VB   | 0.05 | tamano | Empresas pequenas | US
+IWM  | 0.19 | tamano | Pequenas (Russell 2000); hay alternativas mas baratas | US
+QQQ  | 0.20 | tamano | Las 100 mayores del Nasdaq; concentrado en tecnologia | US
+
+# --- Renta fija -------------------------------------------------------------
+BND  | 0.03 | bonos  | Todo el mercado de bonos de EE.UU. | US
+AGG  | 0.03 | bonos  | Bonos agregados (iShares) | US
+TLT  | 0.15 | bonos  | Deuda del Tesoro a largo plazo; se mueve mucho | US
+IEF  | 0.15 | bonos  | Tesoro a medio plazo | US
+SHY  | 0.15 | bonos  | Tesoro a corto plazo; casi equivalente a liquidez | US
+TIP  | 0.19 | bonos  | Bonos ligados a la inflacion | US
+
+# --- Sectores ---------------------------------------------------------------
+XLK  | 0.08 | sector | Tecnologia | US
+XLV  | 0.08 | sector | Salud | US
+XLF  | 0.08 | sector | Bancos y seguros | US
+XLE  | 0.08 | sector | Energia | US
+XLI  | 0.08 | sector | Industrial | US
+XLY  | 0.08 | sector | Consumo discrecional | US
+XLP  | 0.08 | sector | Consumo basico | US
+XLU  | 0.08 | sector | Electricas y agua | US
+XLB  | 0.08 | sector | Materiales | US
+XLRE | 0.08 | sector | Inmobiliario | US
+XLC  | 0.08 | sector | Comunicaciones | US
+
+# --- Activos reales ---------------------------------------------------------
+VNQ  | 0.13 | real   | Inmobiliario cotizado (REIT) | US
+GLD  | 0.40 | real   | Oro fisico; no produce nada, solo cambia de precio | US
+
+# --- Tematicos que tengo en cartera ----------------------------------------
+CEBS.DE | 0.55 | sector | Mineras de cobre (iShares Copper Miners UCITS, Xetra) | IE
+
+# --- Nucleo UCITS: lo que SI se puede comprar desde Espana ------------------
+# Cotizan en Xetra en euros. Son el equivalente europeo de los de arriba.
+SXR8.DE | 0.07 | nucleo | iShares Core S&P 500 UCITS (acumulacion) | IE | eeuu
+VUAA.DE | 0.07 | nucleo | Vanguard S&P 500 UCITS (acumulacion) | IE | eeuu
+EUNL.DE | 0.20 | nucleo | iShares Core MSCI World UCITS: 1.400 empresas de 23 paises | IE | desarrollados
+VWCE.DE | 0.22 | nucleo | Vanguard FTSE All-World UCITS: todo el mundo, incluidos emergentes | IE | mundo
+IS3N.DE | 0.18 | global | iShares Core MSCI Emerging Markets IMI UCITS | IE | emergentes
+EUNA.DE | 0.10 | bonos  | iShares Core Global Aggregate Bond UCITS (cubierto a EUR) | IE
+
+# --- Nucleo UCITS de participacion barata ----------------------------------
+# Mismo indice que los de arriba, pero con la participacion a pocos euros: con
+# poco dinero, un fondo de 700 EUR por participacion simplemente no se puede
+# comprar, por muy bueno que sea.
+SPYL.DE | 0.03 | nucleo | SPDR S&P 500 UCITS (acumulacion), participacion barata | IE | eeuu
+SPYI.DE | 0.17 | nucleo | SPDR MSCI ACWI IMI UCITS: todo el mundo, 99% del mercado | IE | mundo
+XDWD.DE | 0.19 | nucleo | Xtrackers MSCI World UCITS (acumulacion) | IE | desarrollados
