@@ -8,7 +8,7 @@ propone y explica, nunca ejecuta órdenes. Ver [`research/`](research/00-INDICE.
 diseño completo y [`research/10-riesgos-y-limitaciones.md`](research/10-riesgos-y-limitaciones.md)
 para lo que puede salir mal.
 
-## Estado: fases 0 a 5 completas (con interfaz grafica)
+## Estado: fases 0 a 5 completas (con interfaz gráfica)
 
 | Módulo | Estado |
 |---|---|
@@ -50,14 +50,14 @@ para lo que puede salir mal.
 | `gui/` interfaz nativa Win32 (`invest-gui.exe`) | ✅ |
 | Tests (2.966 comprobaciones, 0 fallos) | ✅ |
 
-## Como se usa
+## Cómo se usa
 
-**Con interfaz grafica:** doble clic en `invest.bat` (o ejecutar `build\invest-gui.exe`).
-Cinco pestanas — Cartera, Screener, Ficha, Rebalanceo, Backtest— cada una con su boton.
+**Con interfaz gráfica:** doble clic en `invest.bat` (o ejecutar `build\invest-gui.exe`).
+Cinco pestañas — Cartera, Screener, Ficha, Rebalanceo, Backtest— cada una con su botón.
 Al calcular, la tabla se rellena en la ventana y **se abre el informe HTML en el
-navegador**. Los calculos largos van en un hilo aparte: la ventana no se congela.
+navegador**. Los cálculos largos van en un hilo aparte: la ventana no se congela.
 
-**Desde la linea de comandos:** cualquier comando acepta `--html` y deja el informe en
+**Desde la línea de comandos:** cualquier comando acepta `--html` y deja el informe en
 `informes/`.
 
 ```bash
@@ -69,7 +69,7 @@ navegador**. Los calculos largos van en un hilo aparte: la ventana no se congela
 ```
 
 Los informes HTML son **un solo fichero, sin JavaScript y sin conexion**: CSS y graficos
-SVG en linea. El que guarde hoy se vera igual dentro de diez anos, que es lo que se
+SVG en línea. El que guarde hoy se verá igual dentro de diez años, que es lo que se
 quiere de un registro de decisiones de inversion.
 
 ## El resultado del backtest
